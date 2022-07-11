@@ -1,1 +1,2 @@
-Welcome to the web-todo-6 wiki!
+- [2주차 목표](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/2%EC%A3%BC%EC%B0%A8-%EB%AA%A9%ED%91%9C)
+- [구현](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/%EA%B8%B0%ED%9A%8D)
