@@ -1,3 +1,4 @@
 - [2주차 목표](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/2%EC%A3%BC%EC%B0%A8-%EB%AA%A9%ED%91%9C)
 - [구현](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/%EA%B8%B0%ED%9A%8D)
 - [개발 시 주의사항](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/%EA%B0%9C%EB%B0%9C%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD)
+- [규칙](https://github.com/woowa-techcamp-2022/web-todo-6/wiki/%EA%B7%9C%EC%B9%99)
